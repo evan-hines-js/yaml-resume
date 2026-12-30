@@ -27,7 +27,7 @@ pub struct Resume {
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Contact {
-    pub email: String,
+    pub email: Option<String>,
     pub phone: Option<String>,
     pub location: Option<String>,
     #[serde(default)]

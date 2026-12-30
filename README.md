@@ -46,7 +46,7 @@ For a complete resume, see [`resume.yaml`](resume.yaml) and the page it makes, [
 
 | Section | Fields |
 | --- | --- |
-| `contact` | `email`, and optionally `phone`, `location` and `links` |
+| `contact` | `email`, `phone`, `location` and `links`, each optional |
 | `experience` | `company`, `role`, `dates`, `highlights` |
 | `education` | `school`, `degree`, and optionally `gpa` |
 | `skills` | `category`, `items` |

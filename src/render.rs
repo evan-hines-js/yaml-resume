@@ -147,10 +147,12 @@ fn honor(html: &mut Html, honor: &Honor) {
 }
 
 fn contact(html: &mut Html, contact: &Contact) {
-    let mail = format!("mailto:{}", contact.email);
     let plain = [&contact.phone, &contact.location];
     html.element("div", "contact", |html| {
-        html.element("span", "", |html| html.link(&mail, &contact.email));
+        if let Some(email) = &contact.email {
+            let mail = format!("mailto:{email}");
+            html.element("span", "", |html| html.link(&mail, email));
+        }
         for text in plain.into_iter().flatten() {
             html.element("span", "", |html| html.text(text));
         }
@@ -200,6 +202,17 @@ mod tests {
         let page = page(&yaml).unwrap();
         assert!(!page.contains("<script>"));
         assert_eq!(page.matches("&lt;script&gt;&quot;&amp;").count(), 6);
+    }
+
+    #[test]
+    fn an_email_is_a_link_where_there_is_one() {
+        assert!(
+            page(LEAST)
+                .unwrap()
+                .contains("href=\"mailto:a@example.com\"")
+        );
+        let without = LEAST.replace("email: a@example.com", "location: C");
+        assert!(!page(&without).unwrap().contains("mailto:"));
     }
 
     #[test]
