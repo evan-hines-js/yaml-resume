@@ -58,3 +58,7 @@ Nothing is dropped without telling you: a misspelled field, or a link that doesn
 ## Changing the look
 
 The page's style is [`src/style.css`](src/style.css). The colors and fonts are at the top.
+
+## License
+
+[MIT](LICENSE)
