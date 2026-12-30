@@ -1,0 +1,121 @@
+name: Evan Hines
+title: Control Plane Engineer
+
+contact:
+  location: Livonia, United States
+  links:
+    - https://github.com/evan-hines-js
+
+summary: >
+  Control plane engineer with 9+ years building and operating large-scale
+  systems across insurance, data infrastructure, ad tech and security. I write
+  the software that runs platforms: orchestrators, operators and delivery
+  systems that keep infrastructure in its declared state, so nobody has to do
+  it by hand. I care about systems that are reliable under failure, simple to
+  operate and easy to audit.
+
+experience:
+  - company: Hawk Consulting Group, Inc.
+    role: Control Plane Engineer
+    dates: Apr 2024 - Present
+    highlights:
+      - Own the internal developer platform for a major dental insurer, supporting 100+ engineers
+      - Replaced ad-hoc Bash provisioning of Kubernetes clusters with Terraform and Rancher on OpenStack, shortening deploys and removing manual steps
+      - Hardened the platform for CMMC compliance and closed audit findings
+      - Automated infrastructure provisioning and configuration, taking environment setup from days to hours
+      - Built CI/CD automation for container images and their promotion between environments
+      - Lead platform upgrades with staged rollouts, zero-downtime migrations and post-deploy validation
+
+  - company: AppOmni
+    role: Senior Software Engineer, Infrastructure
+    dates: Aug 2023 - Apr 2024
+    highlights:
+      - Built the cloud orchestration services behind the product, automating tenant provisioning, DNS and resource lifecycles through an API
+      - Wrote a custom auto-scaler for the compute fleet that cut task wait time by 60% and queueing-related pages by 70%
+      - Redesigned database indexing, reducing query latency by 80% and database load by 40%
+      - Cut infrastructure spend by 20% by right-sizing SQL and compute across GCP
+      - Automated DNS for a global multi-region stack, ending manual record management
+      - Established observability infrastructure and the incident response process for the engineering organization
+      - Worked under the change control and audit requirements of a FedRAMP-authorized environment
+
+  - company: Firebolt
+    role: Site Reliability Engineer - Cloud Platform
+    dates: Jan 2022 - Jul 2023
+    highlights:
+      - Designed and operated large-scale, fault-tolerant distributed systems for a cloud data warehouse
+      - Built internal incident management tooling that reduced pager load across service teams by 30%
+      - Developed cost models that informed budgeting and capacity planning for new projects
+
+  - company: Criteo
+    role: Site Reliability Engineer
+    dates: Nov 2019 - Dec 2021
+    highlights:
+      - Operated highly available, low-latency ad-serving infrastructure around the clock
+      - Designed hybrid networking for Kubernetes clusters spanning on-premises and public cloud
+      - Built reliability tooling for latency-sensitive Linux and Windows systems
+
+  - company: X By 2
+    role: Software Consultant
+    dates: May 2017 - Sep 2019
+    highlights:
+      - Built data pipelines for a HIPAA-regulated healthcare environment
+      - Worked directly with clients to scope and deliver custom software
+
+education:
+  - school: Wayne State University - Detroit
+    degree: B.S. Mathematics
+    gpa: "3.93"
+
+  - school: Wayne State University - Detroit
+    degree: B.S. Computer Science
+    gpa: "3.98"
+
+skills:
+  - category: Programming
+    items: [Rust, Elixir, Go, JavaScript, PHP]
+  - category: Cloud
+    items: [Azure, GCP, OpenStack, OVH]
+  - category: Infrastructure
+    items: [Kubernetes, Docker, Terraform, Cilium, Istio, Helm, CI/CD, Linux]
+  - category: Compliance
+    items: [SOC2, FedRAMP, CMMC, HITRUST]
+  - category: Observability
+    items: [Prometheus, Grafana, OpenTelemetry]
+
+projects:
+  - name: Lattice
+    url: https://github.com/evan-hines-js/lattice
+    description: >
+      AI infrastructure management platform built in Rust. Orchestrates multi-cluster
+      GPU workloads, distributed training, and model serving on Kubernetes via
+      high-level CRDs that compile to the full infrastructure stack.
+    highlights:
+      - Distributed training orchestration with PyTorch DDP/DeepSpeed, NCCL topology auto-configuration, and checkpoint management
+      - Model serving with disaggregated prefill/decode, vGPU scheduling via Volcano, and per-tenant rate limiting
+      - Multi-cluster lifecycle management via CAPI with self-managing clusters and outbound-only architecture
+      - Zero-trust bilateral mesh networking with Cilium L4, Istio L7, and Cedar policy authorization
+
+  - name: Playlet
+    url: https://github.com/evan-hines-js/playlet
+    description: >
+      Rust library for running untrusted and AI-agent workloads in isolated, disposable
+      sandboxes. Operators define what each task may run and reach; applications
+      only supply the input.
+    highlights:
+      - Hardware-isolated microVMs via libkrun, or containers, under the same policy
+      - Task lifecycle from admission to cleanup, with typed results, timeouts, and recovery after a host restart
+
+  - name: yaml-resume
+    url: https://github.com/evan-hines-js/yaml-resume
+    description: Rust CLI that turns a YAML file into a clean, print-ready HTML resume
+
+certifications:
+  - name: Certified Kubernetes Administrator
+    date: 2021 - 2024
+  - name: Certified Kubernetes Security Specialist
+    date: 2021 - 2025
+  - name: "Microsoft Certified: Azure Solutions Architect Expert"
+    date: Jan 2018
+
+awards:
+  - name: "'Golden Gear' (Employee of the Month), AppOmni"
